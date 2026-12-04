@@ -6,10 +6,10 @@
 %
 % scenario - random scenario chosen from all scenarios
 % initialPosition - random position in chosen scenario
-% initialAnggle - random angle corresponding to initialPosition
+% initialAngle - random angle corresponding to initialPosition
 % max_time - time until scenario will end, defaults to 100
 %
-model_name = "SAC_MPC_angle_reduced_policy";
+model_name = "SAC_MPC_angle";
 simStepSize = 0.05;
 
 [initialPosition, initialAngle, scenario, max_time, initialVehicleVelocity] = ResetFunction();

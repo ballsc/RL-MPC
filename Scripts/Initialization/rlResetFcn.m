@@ -5,6 +5,8 @@ function in = rlResetFcn(in)
 
     mdl = "SAC_MPC_angle";
 
+    
+
     in = setVariable(in, "max_time", max_time, Workspace=mdl);
     in = setVariable(in, "initialPosition", initialPosition, Workspace=mdl);
     in = setVariable(in, "initialAngle", initialAngle, Workspace="Plant_angle");
